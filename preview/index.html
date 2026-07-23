@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Premium Login Preview — BloodLine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="preview-bg">
+        <canvas id="particle-canvas"></canvas>
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <main id="app">
+        <!-- ROLE SELECTION (Initial State) -->
+        <div id="role-selection" class="section active">
+            <div class="brand-header">
+                <span class="logo-icon">🩸</span>
+                <h1>BloodLine</h1>
+                <p>Select your path to continue</p>
+            </div>
+
+            <div class="role-grid">
+                <div class="role-card" data-role="donor">
+                    <div class="role-icon-wrapper">
+                        <span class="role-emoji"
+                            style="display: flex; align-items: center; justify-content: center;">🩸</span>
+                        <div class="role-glow"></div>
+                    </div>
+                    <h2>I am a Donor</h2>
+                    <p>I want to save lives by donating blood and finding campaigns.</p>
+                    <button class="btn btn-primary">Continue →</button>
+                    <div class="card-border"></div>
+                </div>
+
+                <div class="role-card" data-role="organizer">
+                    <div class="role-icon-wrapper">
+                        <span class="role-emoji">🏥</span>
+                        <div class="role-glow blue"></div>
+                    </div>
+                    <h2>I am an Organizer</h2>
+                    <p>I want to manage campaigns, track analytics and help donor networks.</p>
+                    <button class="btn btn-secondary">Continue →</button>
+                    <div class="card-border"></div>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <a href="../#/">Return to Main Website</a>
+            </div>
+        </div>
+
+        <!-- AUTH FORM (Hidden Initially) -->
+        <div id="auth-section" class="section">
+            <div class="auth-card">
+                <button id="back-to-roles" class="btn-icon">←</button>
+                <div class="auth-header">
+                    <span id="role-badge" class="badge">Donor</span>
+                    <h2 id="auth-title">Welcome Back</h2>
+                    <p id="auth-subtitle">Please enter your credentials to login.</p>
+                </div>
+
+                <div class="auth-tabs">
+                    <button class="tab-btn active" data-mode="login">Login</button>
+                    <button class="tab-btn" data-mode="signup">Register</button>
+                </div>
+
+                <form id="login-form">
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"><i class="fa-regular fa-envelope"></i></span>
+                            <input type="email" placeholder="name@company.com" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Password</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon"><i class="fa-solid fa-lock"></i></span>
+                            <input type="password" placeholder="••••••••" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-submit">
+                        <span class="submit-text">Sign In</span>
+                        <div class="btn-glare"></div>
+                    </button>
+                </form>
+
+                <div class="social-login">
+                    <p>Or continue with</p>
+                    <div class="social-grid">
+                        <button class="social-btn google">
+                            <svg viewBox="0 0 24 24" width="24" height="24">
+                                <path fill="currentColor"
+                                    d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" />
+                                <path fill="currentColor"
+                                    d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" />
+                                <path fill="currentColor"
+                                    d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l3.66-2.84z" />
+                                <path fill="currentColor"
+                                    d="M12 5.38c1.62 0 3.06.56 4.21 1.66l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" />
+                            </svg>
+                        </button>
+                        <button class="social-btn microsoft">
+                            <svg viewBox="0 0 23 23" width="23" height="23">
+                                <path fill="#f35022" d="M1 1h10v10H1z" />
+                                <path fill="#80bb03" d="M12 1h10v10H12z" />
+                                <path fill="#00a1f1" d="M1 12h10v10H1z" />
+                                <path fill="#ffb900" d="M12 12h10v10H12z" />
+                            </svg>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- SUCCESS SPLASH (Hidden) -->
+        <div id="success-splash" class="section">
+            <div class="success-content">
+                <div class="success-ring">
+                    <div class="check-mark">🩸</div>
+                </div>
+                <h2>Login Successful!</h2>
+                <p>Welcome back to the BloodLine network.</p>
+                <div class="success-loader">
+                    <div class="loader-bar"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
