@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="BloodLine — Every Drop Saves Lives" width="100%"/>
-
-<br>
+<p align="center">
+  <img src="assets/banner.svg" alt="BloodLine — Every Drop Saves Lives" width="100%"/>
+</p>
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-bloodline--web.vercel.app-e63946?style=for-the-badge&logo=vercel&logoColor=white)](https://bloodline-web.vercel.app)
 [![JavaScript](https://img.shields.io/badge/Vanilla_JS-ES6%2B-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](#-tech-stack)
@@ -22,9 +22,9 @@ flow through a live analytics dashboard.
 
 ---
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="60%"/>
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="60%"/>
+</p>
 
 ## ✨ What is BloodLine?
 
@@ -43,9 +43,9 @@ directly to Supabase, wrapped in a cinematic dark-crimson interface.
 | 🇮🇳 **Pan-India Ready** — every state & city baked into the filters | 🛡 **Three Roles** — Donor · Organizer · Super Admin, fully guarded |
 | 📊 **Live Analytics** — custom Canvas chart engine, no libraries | 🤖 **Smart Assistant** — quizzes, eligibility checks & voice replies |
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="60%"/>
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="60%"/>
+</p>
 
 ## 📸 Inside the App
 
@@ -89,9 +89,9 @@ leaderboard of top campaigns — all rendered by a custom Canvas 2D engine.
   <sub><b>— State-wise reach · global top campaigns · monthly donor enrollments —</b></sub>
 </p>
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="60%"/>
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="60%"/>
+</p>
 
 ## 🤖 BloodLine Assistant
 
@@ -132,9 +132,9 @@ together: organizer verification, donor monitoring and full campaign control.
   <sub><b>— Central Command · campaign & donor management · live sync indicator —</b></sub>
 </p>
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="60%"/>
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="60%"/>
+</p>
 
 ## ➕ More Screenshots — *paste slots (for me to fill)*
 
@@ -199,9 +199,9 @@ together: organizer verification, donor monitoring and full campaign control.
 </p>
 -->
 
-<div align="center">
-<img src="assets/divider.svg" alt="" width="60%"/>
-</div>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="60%"/>
+</p>
 
 ## 🧭 Feature Highlights
 
@@ -377,9 +377,13 @@ this code is free to use, remix and build upon.
 
 <div align="center">
 
-<img src="assets/divider.svg" alt="" width="45%"/>
+<p align="center">
+  <img src="assets/divider.svg" alt="" width="45%"/>
+</p>
 
-<img src="favicon.svg" alt="BloodLine" width="56"/>
+<p align="center">
+  <img src="favicon.svg" alt="BloodLine" width="56"/>
+</p>
 
 ### 🩸 **BloodLine** — *Every Drop Saves Lives*
 

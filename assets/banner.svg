@@ -65,7 +65,7 @@
   <text x="470" y="150" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="22" font-weight="600" letter-spacing="7" fill="#ff6b7a" opacity="0.95">BLOOD DONATION CAMPAIGN PLATFORM · INDIA</text>
   <text x="466" y="264" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="116" font-weight="800" letter-spacing="1"><tspan fill="#f7f7f9">Blood</tspan><tspan fill="url(#redText)">Line</tspan></text>
   <text x="470" y="324" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="14" fill="#e8e8ed">EVERY DROP SAVES LIVES</text>
-  <line x1="470" y1="354" x2="1160" y2="354" stroke="url(#fadeLine)" stroke-width="1.5" opacity="0.7"/>
+  <rect x="470" y="353.25" width="690" height="1.5" fill="url(#fadeLine)" opacity="0.7"/>
   <text x="470" y="394" font-family="Segoe UI, Helvetica Neue, Arial, sans-serif" font-size="23" fill="#96969f">Create campaigns · Enroll donors · Track impact in real time</text>
 
   <!-- bottom accent -->

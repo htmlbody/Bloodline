@@ -6,9 +6,9 @@
       <stop offset="100%" stop-color="#e63946" stop-opacity="0"/>
     </linearGradient>
   </defs>
-  <line x1="0" y1="14" x2="900" y2="14" stroke="url(#fade)" stroke-width="1.5"/>
-  <circle cx="450" cy="14" r="11" fill="#e63946" opacity="0.22"/>
+  <rect x="0" y="13" width="900" height="2" fill="url(#fade)"/>
+  <circle cx="450" cy="13" r="11" fill="#e63946" opacity="0.22"/>
   <path d="M450 4.5l3.4 3.4a4.8 4.8 0 1 1-6.8 0z" fill="#e63946"/>
-  <circle cx="408" cy="14" r="1.6" fill="#e63946" opacity="0.55"/>
-  <circle cx="492" cy="14" r="1.6" fill="#e63946" opacity="0.55"/>
+  <circle cx="408" cy="14" r="2" fill="#e63946" opacity="0.6"/>
+  <circle cx="492" cy="14" r="2" fill="#e63946" opacity="0.6"/>
 </svg>
